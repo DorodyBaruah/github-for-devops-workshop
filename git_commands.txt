@@ -19,3 +19,5 @@
   git status
   ls
   history
+
+there are some more commands to be added
